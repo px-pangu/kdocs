@@ -3,10 +3,10 @@
 > 操作金山文档（WPS 云文档 / Kdocs）云文档：新建、读取、编辑、搜索、分享，覆盖智能文档、表格、PDF、PPT 与知识库
 
 ![Type](https://img.shields.io/badge/type-Agent%20Skill-4a6b7c)
-![Upstream](https://img.shields.io/badge/upstream-kdocs%20v2.5.7%20-%20金山文档官方%20Skill-8f8a80)
+![Upstream](https://img.shields.io/badge/upstream-kdocs%20v2.9.6%20-%20金山文档官方%20Skill-8f8a80)
 ![License](https://img.shields.io/badge/license-归原作者-b8935a)
 
-> ⚠️ 本仓库是个人使用环境中的 Skill 归档副本，**版权归原提供方**：kdocs v2.5.7 · 金山文档官方 Skill
+> ⚠️ 本仓库是个人使用环境中的 Skill 归档副本，**版权归原提供方**：kdocs v2.9.6 · 金山文档官方 Skill
 
 ## 这是什么
 
